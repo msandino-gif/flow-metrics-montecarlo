@@ -7,3 +7,4 @@ alwaysApply: true
 - Calcula Work Item Age solo para ítems sin fecha_fin como (hoy - fecha_inicio + 1).
 - Nunca muestres métricas desagregadas por persona o asignado (assignee).
 - La simulación Monte Carlo debe usar muestreo con reemplazo (bootstrap) del Throughput histórico real con 10.000 iteraciones.
+- Tras cualquier cambio de producto: seguir `release-workflow.mdc` (docs ES+EN, changelog con fecha, `npm test`, `npm run build`, commit y push).

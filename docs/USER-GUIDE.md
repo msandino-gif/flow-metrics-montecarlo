@@ -257,3 +257,7 @@ npm run typecheck
 ```
 
 More technical detail: [project README](../README.md).
+
+## Changelog
+
+Dated release history: [CHANGELOG.md](../CHANGELOG.md) · [CHANGELOG.es.md](../CHANGELOG.es.md) (ES).

@@ -6,6 +6,12 @@ Panel local de métricas de flujo Kanban con simulación Monte Carlo, alineado a
 - Español: [docs/GUIA-USUARIO.md](docs/GUIA-USUARIO.md)
 - English: [docs/USER-GUIDE.md](docs/USER-GUIDE.md)
 
+**Changelog:**
+- English: [CHANGELOG.md](CHANGELOG.md)
+- Español: [CHANGELOG.es.md](CHANGELOG.es.md)
+
+Every product change should update docs (ES+EN when user-facing), add a dated changelog entry, run `npm test` + `npm run build`, commit, and push (see `.cursor/rules/release-workflow.mdc`).
+
 ## Arranque
 
 ```bash

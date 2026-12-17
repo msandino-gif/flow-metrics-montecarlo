@@ -1,0 +1,38 @@
+---
+description: Cadencia obligatoria de cambio, docs, tests, build, changelog y push
+alwaysApply: true
+---
+
+# Release workflow (obligatorio)
+
+Tras **cualquier** cambio funcional, de UX, docs o reglas en este proyecto, el agente DEBE completar este ciclo **antes de dar por cerrado el turno**. No es opcional ni “si da tiempo”.
+
+## Checklist (en orden)
+
+1. **Implementar** el cambio pedido (mínimo, sin scope creep).
+2. **Documentación bilingüe**
+   - Actualizar `docs/GUIA-USUARIO.md` (ES) y `docs/USER-GUIDE.md` (EN) si el cambio afecta uso, pantallas, métricas o arranque.
+   - Si solo es interno (refactor sin impacto de usuario), anotar al menos una línea en ambos changelogs.
+   - Mantener capturas solo si la UI visible cambia de forma material.
+3. **Changelog con fecha**
+   - Añadir entrada en `CHANGELOG.md` (EN) y `CHANGELOG.es.md` (ES) con **fecha ISO** (`YYYY-MM-DD`) y resumen de la subida.
+   - Agrupar en Added / Changed / Fixed / Docs / Rules según aplique.
+4. **Verificación**
+   - Correr `npm test` y exigir verde.
+   - Correr `npm run build` y exigir éxito.
+   - Correr `npm run typecheck` si hubo cambios de TypeScript.
+5. **Publicar**
+   - Crear commit git (mensaje claro, en inglés o español coherente con el repo).
+   - `git push` a `origin` de la rama actual (por defecto `main`) **salvo que el usuario diga explícitamente que no suba**.
+6. **Informar** al usuario con la URL del commit/repo y qué se documentó.
+
+## Prohibido
+
+- Cerrar un cambio de producto sin tests + build.
+- Actualizar solo un idioma de la guía/changelog cuando el cambio es visible para usuarios.
+- Hacer push de secretos (tokens, `.env`, credenciales).
+- Saltar el changelog “porque es un cambio pequeño”.
+
+## Recuerda también
+
+- Sigue vigentes las reglas PSK en `psk-rules.mdc` (percentiles, Cycle Time, Age, sin assignee, Monte Carlo bootstrap 10k).
